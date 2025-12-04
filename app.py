@@ -9,3 +9,7 @@
 
 def hello():
     return "Hello World!"
+
+
+def hello_json():
+    return {"message": "Hello JSON"}
